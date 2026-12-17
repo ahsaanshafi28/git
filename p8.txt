@@ -1,0 +1,17 @@
+cd ~/GitLab_USN
+git branch -M master
+git switch -c source-branch
+echo "First change" > change1.txt
+git add change1.txt
+git commit -m "Add first change"
+echo "Second change" > change2.txt
+git add change2.txt
+git commit -m "Add second change"
+echo "Third change" > change3.txt
+git add change3.txt
+git commit -m "Add third change"
+git log --oneline
+git switch master
+Replace b2b2b2b and c3c3c3c with your actual commit hashes from git log --oneline
+git cherry-pick b2b2b2b^..c3c3c3c
+git log --oneline
