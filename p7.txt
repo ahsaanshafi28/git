@@ -1,0 +1,14 @@
+mkdir gitlab
+cd gitlab
+git init
+git config user.name "Aditya"
+git config user.email "your-email@example.com"
+
+echo "Calculator app version 1.0" > README.md
+git add README.md
+git commit -m "Save the first working version"
+
+git tag v1.0
+git tag --list
+git log --oneline --decorate
+git show --no-patch v1.0
