@@ -1,0 +1,16 @@
+mkdir GitLab_USN
+cd GitLab_USN
+git init
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+echo "This is the assignment file." > assignment.txt
+git add assignment.txt
+git commit -m "Added assignment file"
+git branch
+git status
+git log --oneline
+Replace COMMIT_ID with the hash from git log --oneline
+git show COMMIT_ID
+git show --format=fuller COMMIT_ID
+git show --no-patch --format=fuller COMMIT_ID
+git status
