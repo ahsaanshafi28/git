@@ -1,0 +1,16 @@
+mkdir gitlab
+cd gitlab
+git init
+git config user.name "JohnDoe"
+git config user.email "johndoe@gmail.com"
+echo "First file" > file1.txt
+git add file1.txt
+git commit -m "First commit"
+echo "Second file" > file2.txt
+git add file2.txt
+git commit -m "Second commit"
+git log --oneline
+git log --format="%an"
+git log --author="JohnDoe" --since="2026-01-01" --until="2026-12-31"
+Corrected from the PDF's --author= "JohnDoe" and until="2026-12-31"
+git log --oneline --author="JohnDoe" --since="2026-01-01" --until="2026-12-31"
