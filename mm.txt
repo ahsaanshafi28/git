@@ -1,0 +1,104 @@
+cd ~/GitLab-USN
+git branch
+git status
+git log --oneline
+git tag v1.0
+git tag
+git show v1.0
+echo "This file represents version 2 of the project." > Exp7.txt
+git status
+git add Exp7.txt
+git commit -m "Added version 2 file"
+git tag v2.0
+git tag
+git show v2.0
+git log --oneline
+git tag v1.5 a1b2c3d
+git tag
+git show v1.5
+git tag
+git show v1.0
+git tag -d v1.5
+git tag
+
+#### Expt. 08: Advanced Git Operations (Cherry-Pick)
+
+```bash
+cd ~/GitLab-USN
+git branch
+git status
+git switch -c Source-branch
+echo "This is the first selected change." > change1.txt
+git add change1.txt
+git commit -m "Add first change"
+echo "This is the second selected change." > change2.txt
+git add change2.txt
+git commit -m "Add second change"
+echo "This is the third selected change." > change3.txt
+git add change3.txt
+git commit -m "Add third change"
+git log --oneline
+git switch master
+git cherry-pick b2b2b2b^..c3c3c3c
+git log --oneline
+git status
+git switch Source-branch
+git log --oneline
+git switch master
+git cherry-pick a1a1a1a
+git log --oneline
+git status
+```[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span)
+
+#### Expt. 09: Analysing and Changing Git History (Specific Commit Details)
+
+```bash
+cd ~/GitLab-USN
+git branch
+git status
+git log --oneline
+git show a1b2c3d
+git show --format=fuller a1b2c3d
+git show --no-patch --format=fuller a1b2c3d
+git status
+```[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span)
+
+#### Expt. 10: Analysing and Changing Git History (Filter by Author & Date)
+
+```bash
+cd ~/GitLab-USN
+git branch
+git status
+git log --oneline
+git log --format="%an"
+git log --author="Adarsha" --since="2026-01-01" --until="2026-12-31"
+git log --oneline --author="Adarsha" --since="2026-01-01" --until="2026-12-31"
+git status
+```[span_18](start_span)[span_18](end_span)[span_19](start_span)[span_19](end_span)
+
+#### Expt. 11: Analysing and Changing Git History (Last Five Commits)
+
+```bash
+cd ~/GitLab-USN
+git branch
+git status
+git log
+git log -5
+git log --oneline -5
+git status
+```[span_20](start_span)[span_20](end_span)[span_21](start_span)[span_21](end_span)
+
+#### Expt. 12: Analysing and Changing Git History (Revert a Commit)
+
+```bash
+cd ~/GitLab-USN
+git branch
+git status
+git log --oneline
+git revert a1b2c3d
+git revert --no-edit a1b2c3d
+git log --oneline
+git status
+```[span_22](start_span)[span_22](end_span)[span_23](start_span)[span_23](end_span)
+
+http://googleusercontent.com/lmdx_content/zxiBfiEkJtdOZYHyJnJdbDnBAWfYzWZlkLTeMEawqakIpbPuuePqVWrzleyfOyMnckceHToLVVqgshenqqMheMnzoRRobhxUcHCKQocvlxZWTgntYHSCJnAxflKhrTcGxEIRgvaX42259
